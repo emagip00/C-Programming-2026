@@ -4,12 +4,13 @@
  * Week 13 - 배열 유틸리티 함수 구현
  * arrayutil.h 에 선언된 함수들의 구현부.
  * main 함수가 없는 함수 모음이므로 단독 실행 파일이 되지 않는다.
- *   컴파일 예: gcc -std=c11 main.c week13/arrayutil.c -I week13
+ * 같은 폴더의 01_배열_유틸리티_실습.c 와 함께 컴파일한다.
+ *   gcc -std=c11 "week13/01_배열_유틸리티_실습.c" \
+ *       week13/arrayutil.c -I week13 -o out
  * 모든 함수는 NULL 포인터와 잘못된 크기를 먼저 확인한다.
  */
 #include <stdio.h>
 #include <stdlib.h>
-#include <string.h>
 #include <limits.h>
 #include "arrayutil.h"
 
