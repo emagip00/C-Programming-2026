@@ -1,3 +1,10 @@
+/*
+ * week05/03_윤년_판별_if_else.c
+ *
+ * Week 05 - 조건문 if ~ else if (과제 6)
+ * 연도를 입력받아 윤년인지 평년인지 판별한다.
+ * 400 배수 -> 윤년, 100 배수 -> 평년, 4 배수 -> 윤년, 그 외 평년.
+ */
 #define _CRT_SECURE_NO_WARNINGS
 #include <stdio.h>
 

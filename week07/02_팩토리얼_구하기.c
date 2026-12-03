@@ -1,3 +1,10 @@
+/*
+ * week07/02_팩토리얼_구하기.c
+ *
+ * Week 07 - 반복문 (과제 13-2)
+ * n! (n 팩토리얼)을 반복문으로 계산한다.
+ * int 는 13! 부터 넘치므로 unsigned long long 을 쓰고 0~20 만 받는다.
+ */
 #include <stdio.h>
 
 void exerc2(void){
