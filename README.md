@@ -9,10 +9,11 @@ Week 13 을 뺀 모든 파일은 서로 의존성이 없어 하나씩 독립적�
 gcc -std=c11 -Wall -Wextra -o out "week07/01_거듭제곱_구하기.c" && ./out
 ```
 
-`week13/arrayutil.c` 는 `main` 이 없는 함수 모음이라 별도의 `main` 과 함께 컴파일해야 합니다.
+`week13/arrayutil.c` 는 `main` 이 없는 함수 모음이라, 이 함수들을 쓰는 파일과 함께 컴파일해야 합니다.
+(`<사용하는파일>.c` 는 과제 제출물에 포함되지 않습니다.)
 
 ```bash
-gcc -std=c11 -Wall -Wextra main.c week13/arrayutil.c -I week13 -o out
+gcc -std=c11 -Wall -Wextra <사용하는파일>.c week13/arrayutil.c -I week13 -o out
 ```
 
 
@@ -115,10 +116,12 @@ gcc -std=c11 -Wall -Wextra main.c week13/arrayutil.c -I week13 -o out
 ---
 
 
-## Week 13: 헤더 파일 분리와 배열 유틸리티
+## Week 13: 배열 유틸리티 함수 모음 (헤더 분리)
+
+제출물은 아래 두 파일입니다.
 
 * `arrayutil.h`: 배열 유틸리티 함수 **선언** 헤더
-* `arrayutil.c`: 위 선언의 **구현** (`main` 없음 — 별도 `main` 과 함께 컴파일)
+* `arrayutil.c`: 위 선언의 **구현** (`main` 없음 — 쓰는 쪽 파일과 함께 컴파일)
 
 제공 함수: 배열 출력·입력·복사·초기화, 10진수 $\rightarrow$ 2진수 변환,
 주사위 시뮬레이션, 로또 번호 추첨(중복 없음), 최댓값 찾기.

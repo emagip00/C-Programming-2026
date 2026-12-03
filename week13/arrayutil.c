@@ -1,15 +1,17 @@
 /*
  * week13/arrayutil.c
  *
- * Week 13 - 배열 유틸리티 함수 구현
- * arrayutil.h 에 선언된 함수들의 구현부.
- * main 함수가 없는 함수 모음이므로 단독 실행 파일이 되지 않는다.
- *   컴파일 예: gcc -std=c11 main.c week13/arrayutil.c -I week13
+ * Week 13 - 배열 유틸리티 함수 모음 (헤더 분리) : 구현부
+ * arrayutil.h 에 선언된 함수들의 구현.
+ *
+ * main 함수가 없는 함수 모음이므로 단독으로는 실행 파일이 되지 않는다.
+ * 이 함수들을 쓰는 쪽에서 #include "arrayutil.h" 한 뒤 함께 컴파일한다.
+ *   gcc -std=c11 <사용하는파일>.c week13/arrayutil.c -I week13 -o out
+ *
  * 모든 함수는 NULL 포인터와 잘못된 크기를 먼저 확인한다.
  */
 #include <stdio.h>
 #include <stdlib.h>
-#include <string.h>
 #include <limits.h>
 #include "arrayutil.h"
 
