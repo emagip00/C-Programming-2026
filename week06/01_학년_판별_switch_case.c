@@ -1,3 +1,10 @@
+/*
+ * week06/01_학년_판별_switch_case.c
+ *
+ * Week 06 - 다중 조건문 switch ~ case (과제 11)
+ * 학년(1~3)을 입력받아 해당 학년을 출력한다.
+ * if ~ else 문을 switch ~ case 로 바꾸는 연습.
+ */
 #define _CRT_SECURE_NO_WARNINGS
 #include <stdio.h>
 

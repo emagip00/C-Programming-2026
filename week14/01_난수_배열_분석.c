@@ -1,3 +1,11 @@
+/*
+ * week14/01_난수_배열_분석.c
+ *
+ * Week 14 - 함수로 기능 나누기
+ * 1~100 난수 30개를 만들어 여러 함수로 나눠 분석한다.
+ *   생성·출력 / 짝수·홀수 개수 / 최댓값·최솟값 / 10의 배수 / 평균
+ * 기능마다 함수를 하나씩 두고 main 은 호출만 담당한다.
+ */
 #include <stdio.h>
 #include <stdlib.h>
 #include <time.h>
@@ -15,7 +23,7 @@ void printMultiplesOf10(int arr[], int size);
 double getAverage(int arr[], int size);
 
 // 메인 함수
-int main() {
+int main(void) {
     int data[SIZE];
 
     srand(time(0));  // 시드 설정

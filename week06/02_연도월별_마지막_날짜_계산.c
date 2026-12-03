@@ -1,3 +1,10 @@
+/*
+ * week06/02_연도월별_마지막_날짜_계산.c
+ *
+ * Week 06 - switch ~ case 와 사용자 정의 함수 (과제 12)
+ * 연도와 월(1~12)을 입력받아 그 달의 마지막 날짜를 출력한다.
+ * 2월은 isleapyear() 로 윤년을 판별해 28일/29일을 가린다.
+ */
 #define _CRT_SECURE_NO_WARNINGS
 #include <stdio.h>
 
