@@ -5,20 +5,8 @@
 
 * 버그를 고친 내역은 [`BUGFIX.md`](BUGFIX.md) 에 정리해 두었습니다.
 
-## 컴파일 방법
 
-Week 13 을 뺀 모든 파일은 서로 의존성이 없어 하나씩 독립적으로 컴파일됩니다.
 
-```bash
-gcc -std=c11 -Wall -Wextra -o out "week07/01_거듭제곱_구하기.c" && ./out
-```
-
-`week13/arrayutil.c` 는 `main` 이 없는 함수 모음이라, 이 함수들을 쓰는 파일과 함께 컴파일해야 합니다.
-(`<사용하는파일>.c` 는 과제 제출물에 포함되지 않습니다.)
-
-```bash
-gcc -std=c11 -Wall -Wextra <사용하는파일>.c week13/arrayutil.c -I week13 -o out
-```
 
 ## 과제 번호 ↔ 파일
 
